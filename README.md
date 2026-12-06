@@ -14,7 +14,7 @@ Final-year Computer Science student at **Parul University** building full-stack 
 
 - 🔭 Currently building AI-powered web applications
 - 📚 Currently learning System Design & Advanced DSA
-- 💻 250+ problems solved on LeetCode
+- 💻 260+ problems solved on LeetCode
 - 🤝 Open to internships and collaboration
 - 📫 Reach me at **ayushdubey3369@gmail.com**
 
