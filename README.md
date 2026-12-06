@@ -55,7 +55,7 @@ Final-year Computer Science student at **Parul University** building full-stack 
 
 - 🏅 Cognizant Technoverse Hackathon (CTH) — Qualifier
 - 🚀 Smart India Hackathon — Qualifier
-- 💻 210+ problems solved on LeetCode
+- 💻 260+ problems solved on LeetCode
 - 🌟 Built and shipped multiple full-stack MERN applications
 
 ---
